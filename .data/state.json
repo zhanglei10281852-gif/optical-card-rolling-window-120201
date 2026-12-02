@@ -1,0 +1,14 @@
+{
+  "devices": [],
+  "rings": [],
+  "cards": [],
+  "feeds": [],
+  "summaries": [],
+  "reservations": [],
+  "ledger": {
+    "events": [],
+    "vouchers": []
+  },
+  "trace": [],
+  "seq": 0
+}

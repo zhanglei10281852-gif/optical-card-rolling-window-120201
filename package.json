@@ -6,7 +6,12 @@
   "engines": {
     "node": "22.x"
   },
+  "bin": {
+    "optical-card": "bin/cli.mjs"
+  },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "scenario": "node bin/cli.mjs scenario inputs/case.json",
+    "serve": "node src/http-server.mjs"
   }
 }
