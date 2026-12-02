@@ -1,0 +1,213 @@
+{
+  "cards": {
+    "K": {
+      "span": [
+        0,
+        8
+      ],
+      "must": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "direction": "forward"
+    },
+    "J": {
+      "span": [
+        0,
+        8
+      ],
+      "must": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "direction": "reverse"
+    }
+  },
+  "devices": {
+    "L": {
+      "capacity": 4,
+      "raw": true
+    },
+    "R": {
+      "capacity": 4,
+      "raw": true
+    },
+    "S": {
+      "raw": false
+    }
+  },
+  "history": [
+    [
+      "feed",
+      "K",
+      "k1",
+      "forward",
+      0
+    ],
+    [
+      "raw",
+      "L",
+      3,
+      7,
+      "k1",
+      [
+        0,
+        3
+      ]
+    ],
+    [
+      "summary",
+      "S",
+      "k1",
+      [
+        5,
+        8
+      ]
+    ],
+    [
+      "raw",
+      "R",
+      0,
+      8,
+      "k1",
+      [
+        3,
+        6
+      ]
+    ],
+    [
+      "onTape",
+      "K",
+      "k1",
+      4
+    ]
+  ],
+  "streams": {
+    "turnAt": 11,
+    "nextFeed": 10,
+    "readTakes": 2,
+    "cursorSchedule": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        3
+      ]
+    ]
+  },
+  "inputs": {
+    "ask": [
+      "audit",
+      "K",
+      "tail",
+      "raw"
+    ],
+    "feed": [
+      "feed",
+      "J",
+      "j1",
+      "reverse",
+      10
+    ],
+    "request": [
+      "fetch",
+      "L",
+      3,
+      7,
+      "k1",
+      10
+    ],
+    "raw": [
+      "chunkArrived",
+      "R",
+      1,
+      9,
+      "k1",
+      [
+        5,
+        8
+      ]
+    ],
+    "handover": [
+      "collect",
+      "K",
+      "k1",
+      12
+    ]
+  },
+  "controls": {
+    "sameIndexLater": [
+      "raw",
+      "L",
+      3,
+      11,
+      "j1",
+      [
+        0,
+        3
+      ]
+    ],
+    "anotherSpan": [
+      "raw",
+      "R",
+      2,
+      10,
+      "k2",
+      [
+        5,
+        8
+      ]
+    ],
+    "alternateRescan": [
+      "feed",
+      "K",
+      "k2",
+      "reverse",
+      8
+    ],
+    "liveTail": [
+      "raw",
+      "R",
+      1,
+      9,
+      "k1",
+      [
+        5,
+        8
+      ]
+    ],
+    "classifyOnly": {
+      "rawRequired": false
+    }
+  },
+  "rawCoverage": {
+    "type": "half-open",
+    "readRequiresSpan": true
+  }
+}
