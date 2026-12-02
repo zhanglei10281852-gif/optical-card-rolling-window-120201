@@ -137,9 +137,9 @@
     ],
     "request": [
       "fetch",
-      "L",
-      3,
-      7,
+      "R",
+      1,
+      9,
       "k1",
       10
     ],
@@ -204,6 +204,12 @@
     ],
     "classifyOnly": {
       "rawRequired": false
+    },
+    "tailExpiry": {
+      "device": "R",
+      "position": 9,
+      "addedByNextFeed": true,
+      "overwritten": 11
     }
   },
   "rawCoverage": {
